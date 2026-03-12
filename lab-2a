@@ -1,0 +1,22 @@
+# Deploy VCF using the HA Deployment Model:
+
+1. Log in to VCF Installer
+2. Click Depot Settings and binary management
+3. Click configure to setup an online depot
+4. Click the box to select all binaries
+5. Click Download
+6. Return home
+7. Click Deployment wizard
+8. Click VMware Cloud Foundation
+9. Continue with New VCF Management
+10. Click Next
+11. Specify version for new VCF fleer, name for the VCF instance, and name of the management domain, Also select HA 
+12. Select appliance size along with FQDN, admin, and root password for each appliance. Keep in mind that DNS entries (Both forward and reverse) need to be configued for each appliance 
+
+* Also because you are using HA deployment model, an external load balancer will need to be configued outside of VCF Installer and provide the FQDN for LB
+VCF has 2 additional componenet that must be deployed with each VCF instance: Fleet Management appliance and operations 
+
+Collector Appliance (Also known as the Cloud Proxy Appliance) Procide the FQDN for both components and checkbox to deploy them using same password using the same password assigned to VCF operations
+
+13. Click Next
+14. Specify 
